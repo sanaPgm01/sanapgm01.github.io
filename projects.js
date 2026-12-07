@@ -462,5 +462,96 @@ const PROJECTS = [
         "Not correct. Expected meaning: Good morning."
       ]
     ]
+  },
+  {
+    "name": "PropertyHub",
+    "category": "web",
+    "tag": "PROPERTY MANAGEMENT",
+    "description": "Manage rental units, monthly payments and maintenance in a persistent local web workspace.",
+    "tech": [
+      "Python",
+      "SQLite",
+      "JavaScript"
+    ],
+    "features": [
+      "Create and edit rental units and tenants",
+      "Record full monthly rent and prevent duplicate payments",
+      "Maintenance queue and CSV export"
+    ],
+    "limit": "Local single-user prototype; no lease history, authentication or payment processing.",
+    "visual": "propertyhub.png",
+    "question": "Choose a sample rental operation.",
+    "options": [
+      [
+        "Record Garden Suite rent",
+        "Illustrative scenario: EUR 1,100 collected for the selected month; a duplicate monthly payment is rejected."
+      ],
+      [
+        "Resolve a task",
+        "Example: entrance light marked resolved; open maintenance count decreases by one."
+      ]
+    ],
+    "video": "propertyhub-walkthrough.mp4"
+  },
+  {
+    "name": "ShopManager",
+    "category": "web",
+    "tag": "COMMERCE OPERATIONS",
+    "description": "Manage product inventory and orders with transactional stock checks and fulfillment tracking.",
+    "tech": [
+      "Python",
+      "SQLite",
+      "JavaScript"
+    ],
+    "features": [
+      "Product and inventory editing",
+      "Atomic order reservation and cancellation",
+      "Order value analytics and CSV export"
+    ],
+    "limit": "Local single-user prototype; no external store, payments, shipping or taxes.",
+    "visual": "shopmanager.png",
+    "question": "Select a sample order for a product with 7 units available.",
+    "options": [
+      [
+        "Order 2 units",
+        "Example: 2 units reserved. Stock falls from 7 to 5; order total EUR 178.00."
+      ],
+      [
+        "Order 10 units",
+        "Example: order rejected due to insufficient stock; stock remains 7."
+      ]
+    ],
+    "video": "shopmanager-walkthrough.mp4"
+  },
+  {
+    "name": "AI Benchmark Studio",
+    "category": "web",
+    "tag": "LLM EVALUATION",
+    "description": "Run controlled exact-match evaluations of local Ollama models and compare saved results.",
+    "tech": [
+      "Python",
+      "Ollama",
+      "SQLite",
+      "JavaScript"
+    ],
+    "features": [
+      "Create up to 10 test prompts and expected answers",
+      "Local Ollama execution with wall-clock latency and tokens/s",
+      "Saved run history and JSON export"
+    ],
+    "limit": "Sample mode is illustrative; actual Ollama execution tested with a mock only. Exact-match is not a general intelligence score.",
+    "visual": "benchmark.png",
+    "question": "Inspect the illustrative evaluation output (no live AI).",
+    "options": [
+      [
+        "Sample exact-match run",
+        "3 cases attempted; 2 matches; 1 mismatch. No latency or throughput measurements: this is a simulated run."
+      ],
+      [
+        "Live mode explanation",
+        "The local application sends each prompt to Ollama and records its actual response, wall-clock latency and generation throughput when available."
+      ]
+    ],
+    "video": "benchmark-walkthrough.mp4"
   }
 ];
