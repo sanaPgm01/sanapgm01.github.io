@@ -346,5 +346,121 @@ const PROJECTS = [
       ]
     ],
     "sample": "{\n  \"question\": \"What are the measured response times and limitations?\",\n  \"sources\": [\n    {\n      \"id\": \"study-A\",\n      \"text\": \"Measured median response times were 1.8 seconds on 30 synthetic requests. Limitations include small sample size.\"\n    },\n    {\n      \"id\": \"study-B\",\n      \"text\": \"Measured response times were 2.4 seconds in a separate test. Hardware differed between experiments.\"\n    }\n  ]\n}"
+  },
+  {
+    "name": "PocketFinance",
+    "category": "mobile",
+    "tag": "PERSONAL FINANCE",
+    "description": "Track income and expenses, set a monthly budget and review spending categories in a local mobile workspace.",
+    "tech": [
+      "JavaScript",
+      "PWA",
+      "Android WebView"
+    ],
+    "features": [
+      "Transaction history and monthly summaries",
+      "Editable budgets and category breakdown",
+      "Local storage and JSON export"
+    ],
+    "limit": "Hybrid mobile prototype. Browser workflows tested with storage shim; Android APK build and device validation pending.",
+    "visual": "pocketfinance-mobile.jpg",
+    "question": "Choose a sample budget scenario.",
+    "options": [
+      [
+        "€1,500 budget / €894.90 spent",
+        "Spent: EUR 894.90\nRemaining: EUR 605.10\nBudget usage: 60% (rounded)"
+      ],
+      [
+        "Add €50 expense",
+        "New spending: EUR 944.90\nRemaining: EUR 555.10"
+      ]
+    ]
+  },
+  {
+    "name": "BeautyBook",
+    "category": "mobile",
+    "tag": "SALON SCHEDULING",
+    "description": "Browse salon services and schedule appointments with a staff availability check.",
+    "tech": [
+      "JavaScript",
+      "PWA",
+      "Android WebView"
+    ],
+    "features": [
+      "Treatment catalog and pricing",
+      "Overlapping appointment detection",
+      "Local schedule and cancellation"
+    ],
+    "limit": "Single-device demo; no live salon integration or payments. Android build and device validation pending.",
+    "visual": "beautybook-mobile.jpg",
+    "question": "Choose a fictional booking scenario.",
+    "options": [
+      [
+        "Book Elena at 14:00 (already occupied)",
+        "Rejected: the selected professional already has a confirmed appointment."
+      ],
+      [
+        "Book Mia at 10:00",
+        "Example: appointment can be recorded locally if available."
+      ]
+    ]
+  },
+  {
+    "name": "NutriSnap",
+    "category": "mobile",
+    "tag": "NUTRITION JOURNAL",
+    "description": "Record meals with optional photos, portion-based nutrient estimates and a daily target.",
+    "tech": [
+      "JavaScript",
+      "PWA",
+      "Optional Ollama"
+    ],
+    "features": [
+      "Food reference list and portion estimates",
+      "Photo attachments and daily journal",
+      "Optional local PC vision suggestion with human review"
+    ],
+    "limit": "Nutrition estimates are illustrative, not medical advice. Android mode uses manual selection; live vision model and APK not validated.",
+    "visual": "nutrisnap-mobile.jpg",
+    "question": "Choose a sample portion.",
+    "options": [
+      [
+        "200 g banana",
+        "Estimated energy: 178 kcal\nProtein: 2.2 g\nCarbs: 45.6 g\nFat: 0.6 g"
+      ],
+      [
+        "150 g cooked chicken breast",
+        "Estimated energy: 248 kcal\nProtein: 46.5 g\nCarbs: 0 g\nFat: 5.4 g"
+      ]
+    ]
+  },
+  {
+    "name": "LingoAI",
+    "category": "mobile",
+    "tag": "LANGUAGE LEARNING",
+    "description": "Practice Italian, French and German using flashcards, typed exercises and progress tracking.",
+    "tech": [
+      "JavaScript",
+      "PWA",
+      "Optional Ollama"
+    ],
+    "features": [
+      "Three beginner phrase sets",
+      "Multiple-choice and typed practice",
+      "Local progress; optional AI tutor on PC"
+    ],
+    "limit": "Fixed phrase-based feedback in offline mode. Live Ollama and Android build not validated.",
+    "visual": "lingoai-mobile.jpg",
+    "question": "Choose a fictional Italian practice answer.",
+    "options": [
+      [
+        "Grazie mille → Thank you very much",
+        "Correct! Meaning matches the sample phrase."
+      ],
+      [
+        "Buongiorno → Good night",
+        "Not correct. Expected meaning: Good morning."
+      ]
+    ]
   }
 ];
