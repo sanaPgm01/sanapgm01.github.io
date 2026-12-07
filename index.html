@@ -1,9 +1,361 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Sana — AI engineering, desktop software and intelligent automation. Explore 20 portfolio prototypes."><meta name="theme-color" content="#101622"><title>Sana | AI & Software Engineering</title><link rel="icon" href="assets/sana.jpg"><link rel="stylesheet" href="style.css"><script src="projects.js" defer></script><script src="app.js" defer></script></head>
-<body><a class="skip" href="#work">Skip to projects</a><header class="top"><div class="wrap nav"><a class="brand" href="#home"><img src="assets/sana.jpg" alt="Sana logo"><span>Sana<span class="dot">.</span><small>ENGINEERING STUDIO</small></span></a><nav aria-label="Main navigation"><a href="#work">Projects</a><a href="#expertise">Expertise</a><a href="#about">About</a></nav><a class="btn outline compact" href="https://github.com/sanaPgm01" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></div></header>
-<main id="home"><section class="hero wrap"><div class="hero-copy"><p class="eyebrow"><span class="signal"></span> AI ENGINEERING / SOFTWARE DEVELOPMENT</p><h1>Intelligent software.<br><span class="gradient">Real-world purpose.</span></h1><p class="lead">I'm Sana, a computer science researcher and software developer. I build local-first AI tools, desktop, mobile and web applications, and business automation prototypes with a focus on practical workflows.</p><div class="actions"><a class="btn primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a><a class="btn outline" href="#about">About me</a></div><div class="techline"><span>Python</span><span>Go</span><span>Ollama</span><span>n8n</span><span>SQL</span></div></div><div class="hero-art"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><img src="assets/sana.jpg" alt="Sana's cyan and violet technology emblem"><div class="art-label"><span class="signal"></span> LOCAL-FIRST ENGINEERING</div></div></section>
-<section class="wrap metrics" aria-label="Portfolio overview"><div><strong>20<span> /</span></strong><small>Portfolio projects</small></div><div><strong>08<span> /</span></strong><small>Desktop applications</small></div><div><strong>05<span> /</span></strong><small>AI automation workflows</small></div><div><strong>04<span> /</span></strong><small>Mobile applications</small></div><div><strong>03<span> /</span></strong><small>Web applications</small></div></section>
-<section id="work" class="wrap section"><div class="sectionhead"><div><p class="eyebrow">01 / SELECTED WORK</p><h2>Built to solve problems.</h2><p>Explore the capabilities, architecture and sample workflows behind each project.</p></div><span class="sectiontag">PORTFOLIO PROTOTYPES</span></div><div class="toolbar"><div id="filters" class="filters" role="group" aria-label="Filter projects"><button data-filter="all" aria-pressed="true">All <span>20</span></button><button data-filter="desktop" aria-pressed="false">Desktop <span>8</span></button><button data-filter="agent" aria-pressed="false">AI & automation <span>5</span></button><button data-filter="mobile" aria-pressed="false">Mobile <span>4</span></button><button data-filter="web" aria-pressed="false">Web <span>3</span></button></div><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search projects" aria-label="Search projects"></label></div><p class="resultcount" id="count" aria-live="polite"></p><div id="projects" class="project-grid"></div><noscript>Enable JavaScript to view project details and interactive examples.</noscript></section>
-<section id="expertise" class="wrap section"><div class="sectionhead"><div><p class="eyebrow">02 / ENGINEERING TOOLKIT</p><h2>From idea to implementation.</h2><p>Technical capabilities demonstrated by the collection.</p></div></div><div class="expert-grid"><article><span class="num">01 / AI</span><h3>Applied intelligence</h3><p>Local LLMs, document retrieval, speech recognition and review-first automation.</p><div class="tags"><span>Ollama</span><span>RAG</span><span>Whisper</span></div></article><article><span class="num">02 / SOFTWARE</span><h3>Desktop engineering</h3><p>Desktop, hybrid mobile and full-stack web interfaces, persistent data, business workflows and Windows executables.</p><div class="tags"><span>Python</span><span>Go</span><span>Tk/Ttk</span><span>Win32</span><span>PWA</span><span>JavaScript</span></div></article><article><span class="num">03 / DATA</span><h3>Data & automation</h3><p>Data extraction, visual analytics, workflow orchestration and structured reporting.</p><div class="tags"><span>SQLite</span><span>n8n</span><span>Pandas</span><span>OCR</span></div></article></div></section>
-<section id="about" class="wrap section about"><div><p class="eyebrow">03 / ABOUT</p><h2>Research mindset.<br>Engineering practice.</h2><p>Computer science researcher with a PhD in Computer Science, based in Italy. My portfolio brings together software design, applied AI and practical business processes.</p><p>These independent prototypes are designed for demonstration and evaluation. Source code is kept private. The public examples use fictional data and do not send messages or connect to live AI services.</p></div><div class="contact"><p class="eyebrow">CONNECT</p><h3>Let's connect.</h3><p>Find my professional profile on GitHub. Additional contact channels can be added here later.</p><a class="btn primary" href="https://github.com/sanaPgm01" target="_blank" rel="noopener">View GitHub profile ↗</a></div></section></main><footer class="wrap footer"><span>© <span id="year">2026</span> Sana · Engineering portfolio</span><span>Prototype showcase · Italy</span><a href="#home">Back to top ↑</a></footer>
-<dialog id="detail" aria-labelledby="detail-title"><div class="modal"><div class="modal-top"><span class="eyebrow" id="detail-category"></span><button class="close" aria-label="Close project details">×</button></div><div id="detail-body"></div></div></dialog></body></html>
+ <!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="Sana — AI engineering, desktop software and intelligent automation. Explore 20 portfolio prototypes.">
+    <meta name="theme-color" content="#101622">
+
+    <title>Sana | AI & Software Engineering</title>
+
+    <link rel="icon" href="assets/sana.jpg">
+    <link rel="stylesheet" href="style.css?v=20">
+
+    <script src="projects.js?v=20" defer></script>
+    <script src="app.js?v=20" defer></script>
+</head>
+
+<body>
+
+<a class="skip" href="#work">Skip to projects</a>
+
+<header class="top">
+    <div class="wrap nav">
+        <a class="brand" href="#home">
+            <img src="assets/sana.jpg" alt="Sana logo">
+            <span>
+                Sana<span class="dot">.</span>
+                <small>ENGINEERING STUDIO</small>
+            </span>
+        </a>
+
+        <nav aria-label="Main navigation">
+            <a href="#work">Projects</a>
+            <a href="#expertise">Expertise</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <a class="btn outline compact"
+           href="https://github.com/sanaPgm01"
+           target="_blank" rel="noopener">
+            GitHub <span aria-hidden="true">↗</span>
+        </a>
+    </div>
+</header>
+
+<main id="home">
+
+    <section class="hero wrap">
+
+        <div class="hero-copy">
+
+            <p class="eyebrow">
+                <span class="signal"></span>
+                AI ENGINEERING / SOFTWARE DEVELOPMENT
+            </p>
+
+            <h1>
+                Intelligent software.<br>
+                <span class="gradient">Real-world purpose.</span>
+            </h1>
+
+            <p class="lead">
+                I'm Sana, a computer science researcher and software
+                developer. I build local-first AI tools, desktop,
+                mobile and web applications, and business automation
+                prototypes with a focus on practical workflows.
+            </p>
+
+            <div class="actions">
+                <a class="btn primary" href="#work">
+                    Explore my work
+                    <span aria-hidden="true">↓</span>
+                </a>
+
+                <a class="btn outline" href="#about">
+                    About me
+                </a>
+            </div>
+
+            <div class="techline">
+                <span>Python</span>
+                <span>Go</span>
+                <span>Ollama</span>
+                <span>n8n</span>
+                <span>SQL</span>
+            </div>
+
+        </div>
+
+        <div class="hero-art">
+            <div class="orbit orbit-a"></div>
+            <div class="orbit orbit-b"></div>
+
+            <img src="assets/sana.jpg"
+                 alt="Sana's cyan and violet technology emblem">
+
+            <div class="art-label">
+                <span class="signal"></span>
+                LOCAL-FIRST ENGINEERING
+            </div>
+        </div>
+
+    </section>
+
+    <section class="wrap metrics" aria-label="Portfolio overview">
+
+        <div>
+            <strong>20<span> /</span></strong>
+            <small>Portfolio projects</small>
+        </div>
+
+        <div>
+            <strong>08<span> /</span></strong>
+            <small>Desktop applications</small>
+        </div>
+
+        <div>
+            <strong>05<span> /</span></strong>
+            <small>AI automation workflows</small>
+        </div>
+
+        <div>
+            <strong>04<span> /</span></strong>
+            <small>Mobile applications</small>
+        </div>
+
+        <div>
+            <strong>03<span> /</span></strong>
+            <small>Web applications</small>
+        </div>
+
+    </section>
+
+    <section id="work" class="wrap section">
+
+        <div class="sectionhead">
+            <div>
+                <p class="eyebrow">01 / SELECTED WORK</p>
+                <h2>Built to solve problems.</h2>
+
+                <p>
+                    Explore the capabilities, architecture and
+                    sample workflows behind each project.
+                </p>
+            </div>
+
+            <span class="sectiontag">PORTFOLIO PROTOTYPES</span>
+        </div>
+
+        <div class="toolbar">
+
+            <div id="filters"
+                 class="filters"
+                 role="group"
+                 aria-label="Filter projects">
+
+                <button data-filter="all" aria-pressed="true">
+                    All <span>20</span>
+                </button>
+
+                <button data-filter="desktop" aria-pressed="false">
+                    Desktop <span>8</span>
+                </button>
+
+                <button data-filter="agent" aria-pressed="false">
+                    AI &amp; automation <span>5</span>
+                </button>
+
+                <button data-filter="mobile" aria-pressed="false">
+                    Mobile <span>4</span>
+                </button>
+
+                <button data-filter="web" aria-pressed="false">
+                    Web <span>3</span>
+                </button>
+
+            </div>
+
+            <label class="search">
+                <span aria-hidden="true">⌕</span>
+                <input id="search"
+                       type="search"
+                       placeholder="Search projects"
+                       aria-label="Search projects">
+            </label>
+
+        </div>
+
+        <p class="resultcount"
+           id="count"
+           aria-live="polite"></p>
+
+        <div id="projects" class="project-grid"></div>
+
+        <noscript>
+            Enable JavaScript to view project details
+            and interactive examples.
+        </noscript>
+
+    </section>
+
+    <section id="expertise" class="wrap section">
+
+        <div class="sectionhead">
+            <div>
+                <p class="eyebrow">02 / ENGINEERING TOOLKIT</p>
+                <h2>From idea to implementation.</h2>
+
+                <p>
+                    Technical capabilities demonstrated
+                    by the collection.
+                </p>
+            </div>
+        </div>
+
+        <div class="expert-grid">
+
+            <article>
+                <span class="num">01 / AI</span>
+
+                <h3>Applied intelligence</h3>
+
+                <p>
+                    Local LLMs, document retrieval,
+                    speech recognition and review-first automation.
+                </p>
+
+                <div class="tags">
+                    <span>Ollama</span>
+                    <span>RAG</span>
+                    <span>Whisper</span>
+                </div>
+            </article>
+
+            <article>
+                <span class="num">02 / SOFTWARE</span>
+
+                <h3>Desktop engineering</h3>
+
+                <p>
+                    Desktop, hybrid mobile and full-stack web interfaces,
+                    persistent data, business workflows and Windows
+                    executables.
+                </p>
+
+                <div class="tags">
+                    <span>Python</span>
+                    <span>Go</span>
+                    <span>Tk/Ttk</span>
+                    <span>Win32</span>
+                    <span>PWA</span>
+                    <span>JavaScript</span>
+                </div>
+            </article>
+
+            <article>
+                <span class="num">03 / DATA</span>
+
+                <h3>Data &amp; automation</h3>
+
+                <p>
+                    Data extraction, visual analytics,
+                    workflow orchestration and structured reporting.
+                </p>
+
+                <div class="tags">
+                    <span>SQLite</span>
+                    <span>n8n</span>
+                    <span>Pandas</span>
+                    <span>OCR</span>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+    <section id="about" class="wrap section about">
+
+        <div>
+
+            <p class="eyebrow">03 / ABOUT</p>
+
+            <h2>
+                Research mindset.<br>
+                Engineering practice.
+            </h2>
+
+            <p>
+                Computer science researcher with a PhD in Computer
+                Science, based in Italy. My portfolio brings together
+                software design, applied AI and practical business
+                processes.
+            </p>
+
+            <p>
+                These independent prototypes are designed for
+                demonstration and evaluation. Source code is kept
+                private. The public examples use fictional data
+                and do not send messages or connect to live AI services.
+            </p>
+
+        </div>
+
+        <div class="contact">
+
+            <p class="eyebrow">CONNECT</p>
+
+            <h3>Let's connect.</h3>
+
+            <p>
+                Find my professional profile on GitHub.
+                Additional contact channels can be added here later.
+            </p>
+
+            <a class="btn primary"
+               href="https://github.com/sanaPgm01"
+               target="_blank"
+               rel="noopener">
+                View GitHub profile ↗
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="wrap footer">
+
+    <span>
+        © <span id="year">2026</span>
+        Sana · Engineering portfolio
+    </span>
+
+    <span>Prototype showcase · Italy</span>
+
+    <a href="#home">Back to top ↑</a>
+
+</footer>
+
+<dialog id="detail" aria-labelledby="detail-title">
+
+    <div class="modal">
+
+        <div class="modal-top">
+            <span class="eyebrow" id="detail-category"></span>
+
+            <button class="close" aria-label="Close project details">
+                ×
+            </button>
+        </div>
+
+        <div id="detail-body"></div>
+
+    </div>
+
+</dialog>
+
+</body>
+</html>
